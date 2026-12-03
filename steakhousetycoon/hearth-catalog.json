@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "cuts": [
+    {
+      "id": "ribeye",
+      "name": "Ribeye",
+      "tier": "Heritage",
+      "note": "Rich marbling and a broad, generous cap.",
+      "price": 14,
+      "yieldPercent": 86,
+      "richness": "rich",
+      "method": "castIron",
+      "doneness": "mediumRare"
+    },
+    {
+      "id": "strip",
+      "name": "New York Strip",
+      "tier": "Heritage",
+      "note": "Dense grain with a clean ribbon of fat.",
+      "price": 12,
+      "yieldPercent": 88,
+      "richness": "balanced",
+      "method": "charcoal",
+      "doneness": "mediumRare"
+    },
+    {
+      "id": "filet",
+      "name": "Tenderloin Filet",
+      "tier": "Reserve",
+      "note": "A lean, compact centerpiece with a fine grain.",
+      "price": 19,
+      "yieldPercent": 93,
+      "richness": "lean",
+      "method": "sousVide",
+      "doneness": "mediumRare"
+    },
+    {
+      "id": "hanger",
+      "name": "Hanger Steak",
+      "tier": "Butcher’s Cut",
+      "note": "Deep beef flavor and a pronounced grain.",
+      "price": 9,
+      "yieldPercent": 81,
+      "richness": "balanced",
+      "method": "charcoal",
+      "doneness": "mediumRare"
+    },
+    {
+      "id": "flatIron",
+      "name": "Flat Iron",
+      "tier": "Butcher’s Cut",
+      "note": "A tender shoulder cut with even grain.",
+      "price": 8,
+      "yieldPercent": 92,
+      "richness": "lean",
+      "method": "castIron",
+      "doneness": "medium"
+    },
+    {
+      "id": "picanha",
+      "name": "Picanha",
+      "tier": "Heritage",
+      "note": "A lean center framed by a broad fat cap.",
+      "price": 11,
+      "yieldPercent": 80,
+      "richness": "balanced",
+      "method": "charcoal",
+      "doneness": "mediumRare"
+    },
+    {
+      "id": "triTip",
+      "name": "Tri-tip",
+      "tier": "Heritage",
+      "note": "A wide roast with two distinct grain directions.",
+      "price": 10,
+      "yieldPercent": 87,
+      "richness": "lean",
+      "method": "reverseSear",
+      "doneness": "medium"
+    },
+    {
+      "id": "porterhouse",
+      "name": "Porterhouse",
+      "tier": "Reserve",
+      "note": "A bone-in cut pairing strip and tenderloin.",
+      "price": 17,
+      "yieldPercent": 74,
+      "richness": "rich",
+      "method": "reverseSear",
+      "doneness": "mediumRare"
+    },
+    {
+      "id": "cowboy",
+      "name": "Cowboy Ribeye",
+      "tier": "Reserve",
+      "note": "A thick bone-in ribeye for a shared plate.",
+      "price": 22,
+      "yieldPercent": 72,
+      "richness": "rich",
+      "method": "reverseSear",
+      "doneness": "mediumRare"
+    },
+    {
+      "id": "wagyu",
+      "name": "Japanese A5 Wagyu",
+      "tier": "Rare Allocation",
+      "note": "Intense marbling suited to small tasting portions.",
+      "price": 39,
+      "yieldPercent": 90,
+      "richness": "rich",
+      "method": "castIron",
+      "doneness": "medium"
+    },
+    {
+      "id": "olive",
+      "name": "Olive Wagyu",
+      "tier": "Rare Allocation",
+      "note": "A rich tasting cut with a fine web of marbling.",
+      "price": 46,
+      "yieldPercent": 90,
+      "richness": "rich",
+      "method": "castIron",
+      "doneness": "medium"
+    },
+    {
+      "id": "galician",
+      "name": "Galician Rib Steak",
+      "tier": "Rare Allocation",
+      "note": "A deeply flavored rib cut with firm texture.",
+      "price": 28,
+      "yieldPercent": 79,
+      "richness": "rich",
+      "method": "charcoal",
+      "doneness": "mediumRare"
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "flint",
+      "name": "Flint & Field",
+      "region": "Heritage ranch allocations",
+      "leadDays": 2,
+      "priceFactor": 100,
+      "cuts": [
+        "ribeye",
+        "strip",
+        "hanger",
+        "flatIron",
+        "picanha",
+        "triTip"
+      ]
+    },
+    {
+      "id": "north",
+      "name": "North Cut Provisioners",
+      "region": "Whole-muscle and bone-in cuts",
+      "leadDays": 3,
+      "priceFactor": 106,
+      "cuts": [
+        "ribeye",
+        "strip",
+        "filet",
+        "porterhouse",
+        "cowboy"
+      ]
+    },
+    {
+      "id": "reserve",
+      "name": "The Reserve Exchange",
+      "region": "Small-lot tasting cuts",
+      "leadDays": 5,
+      "priceFactor": 112,
+      "cuts": [
+        "filet",
+        "wagyu",
+        "olive",
+        "galician"
+      ]
+    }
+  ]
+}
